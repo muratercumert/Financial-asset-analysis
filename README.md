@@ -2,6 +2,9 @@
 
 A full-stack web application for analyzing financial assets, converted from a Jupyter Notebook. This tool allows users to select assets, view Black-Scholes option prices, comparative statistics, and historical performance.
 
+> [!NOTE]
+> This project was prepared with **Antigravity** for the purpose of the **Generative AI Bootcamp**. It demonstrates the capability of AI agents to transform legacy code (Jupyter Notebooks) into modern, full-stack web applications.
+
 ## Features
 
 -   **Asset Selection**: Analyze between 2 and 5 assets simultaneously.
